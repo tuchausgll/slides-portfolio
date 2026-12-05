@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Полное портфолио — Дизайн презентаций МВЕУ / МВЕК</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">← НА ГЛАВНУЮ <span class="logo-sub">× МВЕУ / МВЕК</span></a>
+      <div class="nav">
+        <a href="https://vk.ru/id751983652" target="_blank" rel="noopener noreferrer" class="nav-accent">Написать в ВК ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-label">АРХИВ РАБОТ / 2025–2026</div>
+      <h1 class="portfolio-hero-title">ВСЕ <span class="text-orange">КЕЙСЫ</span></h1>
+      <p class="hero-lead" style="margin-bottom: 32px;">
+        Нажмите на любой слайд, чтобы открыть его крупнее и посмотреть детали верстки.
+      </p>
+
+      <!-- Фильтры по категориям (добавлены твои вкладки) -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Все работы (10)</button>
+        <button class="filter-btn" data-filter="english">Английский язык</button>
+        <button class="filter-btn" data-filter="lit">Литература</button>
+        <button class="filter-btn" data-filter="tech">Технические и IT</button>
+        <button class="filter-btn" data-filter="hum">Гуманитарные</button>
+        <button class="filter-btn" data-filter="science">Научные доклады</button>
+      </div>
+
+      <!-- Сетка всех работ -->
+      <div class="portfolio-full-grid">
+        <!-- ТВОЯ РАБОТА 1 -->
+        <article class="case-card clickable-slide" data-category="english" data-title="Modal Verbs — Тёмная тема" data-desc="Конспект по английской грамматике (10 слайдов). Яркие визуальные плашки-стикеры и тёмный фон для лучшего восприятия на проекторе.">
+          <div class="case-img">
+            <img src="modal_dark.png" alt="Modal Verbs тёмная тема" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag">АНГЛИЙСКИЙ ЯЗЫК</span>
+            <h4>Modal Verbs (Тёмная тема)</h4>
+            <p>10 слайдов · Конспект грамматики с цветовым кодированием</p>
+          </div>
+        </article>
+
+        <!-- ТВОЯ РАБОТА 2 -->
+        <article class="case-card clickable-slide" data-category="english" data-title="Modal Verbs — Светлый минимализм" data-desc="Альтернативная светлая версия презентации по модальным глаголам: много воздуха, чистые карточки и акцентная типографика.">
+          <div class="case-img">
+            <img src="modal_light.png" alt="Modal Verbs светлая тема" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag tag-blue">АНГЛИЙСКИЙ ЯЗЫК</span>
+            <h4>Modal Verbs (Светлая тема)</h4>
+            <p>10 слайдов · Минималистичная модульная сетка</p>
+          </div>
+        </article>
+
+        <!-- ТВОЯ РАБОТА 3 -->
+        <article class="case-card clickable-slide" data-category="lit" data-title="Угрюм-Бурчеев — Журнальная верстка" data-desc="Анализ образа персонажа из «Истории одного города» М. Е. Салтыкова-Щедрина. Акцент на иллюстрации и структурированных тезисах.">
+          <div class="case-img">
+            <img src="ugryum_1.png" alt="Угрюм-Бурчеев вариант 1" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag">ЛИТЕРАТУРА</span>
+            <h4>Образ Угрюм-Бурчеева (Вариант 1)</h4>
+            <p>М. Е. Салтыков-Щедрин · Редакционная верстка с иллюстрацией</p>
+          </div>
+        </article>
+
+        <!-- ТВОЯ РАБОТА 4 -->
+        <article class="case-card clickable-slide" data-category="lit" data-title="Угрюм-Бурчеев — Карточки и выводы" data-desc="Второй вариант подачи литературного разбора: разделение на смысловые блоки с вынесением главного вывода в акцентную плашку.">
+          <div class="case-img">
+            <img src="ugryum_2.png" alt="Угрюм-Бурчеев вариант 2" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag tag-blue">ЛИТЕРАТУРА</span>
+            <h4>Образ Угрюм-Бурчеева (Вариант 2)</h4>
+            <p>М. Е. Салтыков-Щедрин · Сравнительные карточки и резюме</p>
+          </div>
+        </article>
+        <!-- ОСТАЛЬНЫЕ РАБОТЫ -->
+        <article class="case-card clickable-slide" data-category="tech" data-title="Алгоритмы и структуры данных" data-desc="Полный редизайн курса из 12 лекций. Схемы перерисованы в векторе с цветовой кодировкой.">
+          <div class="case-img">
+            <img src="slide1.png" alt="Схема алгоритма" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag">ТЕХНИЧЕСКИЕ И IT</span>
+            <h4>Алгоритмы и структуры данных</h4>
+            <p>12 лекций · Единый шаблон + векторные схемы</p>
+          </div>
+        </article>
+
+        <article class="case-card clickable-slide" data-category="hum" data-title="История искусств XX века" data-desc="Журнальная сетка с акцентом на иллюстрации, цитаты и хронологию течений.">
+          <div class="case-img">
+            <img src="slide2.png" alt="Журнальная верстка" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag tag-blue">ГУМАНИТАРНЫЕ</span>
+            <h4>История искусств XX века</h4>
+            <p>Редакционный стиль · Крупная антиква и фото</p>
+          </div>
+        </article>
+
+        <article class="case-card clickable-slide" data-category="science" data-title="Защита диссертации / Грант" data-desc="Структурирование 25 слайдов: вынесены главные выводы, графики очищены от визуального шума.">
+          <div class="case-img">
+            <img src="slide3.png" alt="Графики и данные" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag">НАУЧНЫЕ ДОКЛАДЫ</span>
+            <h4>Выступление на конференции</h4>
+            <p>Инфографика · Визуализация статистики</p>
+          </div>
+        </article>
+
+        <article class="case-card clickable-slide" data-category="tech" data-title="Физика твердого тела" data-desc="Перевод формул и громоздких таблиц из Word в читаемые карточки с акцентами.">
+          <div class="case-img">
+            <img src="slide4.png" alt="Формулы и карточки" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag">ТЕХНИЧЕСКИЕ И IT</span>
+            <h4>Физика твердого тела</h4>
+            <p>Редизайн с нуля · Акцент на формулах</p>
+          </div>
+        </article>
+
+        <article class="case-card clickable-slide" data-category="hum" data-title="Экономика и менеджмент" data-desc="Сравнительные таблицы, кейс-стади и интерактивные блоки для семинаров.">
+          <div class="case-img">
+            <img src="slide5.png" alt="Таблица сравнения" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag tag-blue">ГУМАНИТАРНЫЕ</span>
+            <h4>Экономика и менеджмент</h4>
+            <p>Шаблон курса · Интерактивные слайды</p>
+          </div>
+        </article>
+
+        <article class="case-card clickable-slide" data-category="science" data-title="Биоинформатика и генетика" data-desc="Сложные биологические цепочки, разбитые на понятные этапы с анимацией появления.">
+          <div class="case-img">
+            <img src="slide6.png" alt="Пошаговая схема" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag">НАУЧНЫЕ ДОКЛАДЫ</span>
+            <h4>Биоинформатика и генетика</h4>
+            <p>Сложная инфографика · Анимация в PPTX</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- Модальное окно просмотра слайда -->
+  <div class="modal" id="slideModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">✕ Закрыть</button>
+      <div class="modal-preview" id="modalImg"></div>
+      <h3 id="modalTitle">Название кейса</h3>
+      <p id="modalDesc">Описание кейса</p>
+    </div>
+  </div>
+
+  <script>
+    // Фильтрация работ по вкладкам
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.portfolio-full-grid .case-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Открытие большой картинки в модальном окне
+    const modal = document.getElementById('slideModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalImg = document.getElementById('modalImg');
+    const modalClose = document.getElementById('modalClose');
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        modalTitle.textContent = card.getAttribute('data-title');
+        modalDesc.textContent = card.getAttribute('data-desc');
+        modalImg.innerHTML = card.querySelector('.case-img').innerHTML;
+        modal.classList.add('open');
+      });
+    });
+
+    modalClose.addEventListener('click', () => modal.classList.remove('open'));
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.remove('open');
+    });
+  </script>
+</body>
+</html>

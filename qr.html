@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поделиться портфолио — QR-код</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">← НА ГЛАВНУЮ <span class="logo-sub">× МВЕУ / МВЕК</span></a>
+    </div>
+  </header>
+
+  <main class="section" style="min-height: calc(100vh - 64px); display: flex; align-items: center;">
+    <div class="container" style="text-align: center; max-width: 540px;">
+      <div class="section-label">БЫСТРЫЙ ДОСТУП</div>
+      <h1 class="section-title" style="margin: 0 auto 16px;">ПОДЕЛИТЬСЯ <span class="text-orange">ПОРТФОЛИО</span></h1>
+      <p style="color: var(--muted); margin-bottom: 32px; font-size: 15px;">
+        Наведите камеру смартфона на QR-код, чтобы открыть примеры работ и контакты.
+      </p>
+
+      <!-- Карточка с крупным QR-кодом -->
+      <div style="background: #fff; border: 1.5px solid var(--text); padding: 28px; display: inline-block; margin-bottom: 28px;">
+        <img id="qrImage" src="" alt="QR-код портфолио" style="width: 260px; height: 260px; display: block;">
+      </div>
+
+      <div>
+        <button type="button" class="btn btn-primary" id="copySiteBtn">
+          Скопировать ссылку на сайт
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Автоматически берет ссылку на главную страницу вашего сайта
+    const siteUrl = window.location.href.replace('qr.html', 'index.html');
+    
+    // Генерирует крупный QR-код в фирменном синем цвете МВЕУ (#1D5BFF)
+    const qrImg = document.getElementById('qrImage');
+    qrImg.src = `https://qrserver.com{encodeURIComponent(siteUrl)}`;
+
+    // Кнопка копирования ссылки
+    const copyBtn = document.getElementById('copySiteBtn');
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText(siteUrl);
+      const oldText = copyBtn.textContent;
+      copyBtn.textContent = 'Ссылка скопирована ✓';
+      setTimeout(() => { copyBtn.textContent = oldText; }, 2000);
+    });
+  </script>
+</body>
+</html>

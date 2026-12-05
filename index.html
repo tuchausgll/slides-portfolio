@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дизайн презентаций для преподавателей МВЕУ / МВЕК</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Навигация -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">SLIDE / STUDIO <span class="logo-sub">× МВЕУ / МВЕК</span></div>
+      <nav class="nav">
+        <a href="#benefits">До / После</a>
+        <a href="#preview">Примеры</a>
+        <a href="#formats">Форматы</a>
+        <a href="portfolio.html" target="_blank" rel="noopener noreferrer" class="nav-accent">Портфолио ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-photo-placeholder">
+        <!-- Поменяй me.jpg на имя своего файла с фото -->
+        <img src="me.jpg" alt="Мое фото" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line-1">ДИЗАЙН</span>
+        <span class="line-2">ДЛЯ ВАШИХ</span>
+        <span class="line-3">ЛЕКЦИЙ</span>
+      </h1>
+
+      <div class="badge-pill">СБЕРЕГУ ВАШИ ВЫХОДНЫЕ · СПЕЦУСЛОВИЯ ДЛЯ ПРЕПОДАВАТЕЛЕЙ МВЕК</div>
+
+      <div class="hero-bottom">
+        <p class="hero-lead">
+          Превращаю сухие конспекты, сложные схемы и громоздкие таблицы в структурированные презентации, которые удерживают внимание студентов с первого слайда.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Обсудить курс</a>
+          <a href="portfolio.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Полное портфолио ↗</a>
+            <a href="qr.html" target="_blank" rel="noopener noreferrer" class="btn btn-blue">Поделиться (QR) ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Блок преимуществ + ИНТЕРАКТИВНЫЙ ПОЛЗУНОК ДО / ПОСЛЕ -->
+  <section id="benefits" class="section">
+    <div class="container">
+      <div class="section-label">01 / НАГЛЯДНАЯ РАЗНИЦА</div>
+      <h2 class="section-title" style="margin-bottom: 36px;">
+        Хороший материал заслуживает <span class="serif-italic">современной</span> подачи
+      </h2>
+
+      <!-- Интерактивный слайдер До / После с картинками -->
+      <div class="ba-wrapper">
+        <div class="ba-container" id="baContainer">
+          <!-- Слой ПОСЛЕ -->
+          <div class="ba-image ba-after">
+            <img src="after.png" alt="После редизайна">
+            <span class="ba-label ba-label-after">ПОСЛЕ</span>
+          </div>
+
+          <!-- Слой ДО -->
+          <div class="ba-image ba-before" id="baBefore">
+            <img src="before.png" alt="До редизайна">
+            <span class="ba-label ba-label-before">ДО</span>
+          </div>
+
+          <!-- Вертикальная шторка с ручкой -->
+          <div class="ba-handle" id="baHandle">
+            <div class="ba-handle-line"></div>
+            <div class="ba-handle-circle">↔</div>
+          </div>
+
+          <!-- Невидимый ползунок поверх -->
+          <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Сравнить до и после">
+        </div>
+        <p class="ba-hint">← Потяните ползунок влево или вправо, чтобы сравнить подачу материала →</p>
+      </div>
+
+      <!-- Список преимуществ -->
+      <div class="divider-list">
+        <div class="divider-row">
+          <h3>Экономия времени</h3>
+          <p>Вы присылаете тезисы, план лекции или старый файл — я беру на себя структуру, верстку, подбор иконок и отрисовку графиков.</p>
+        </div>
+        <div class="divider-row">
+          <h3>Фокус аудитории</h3>
+          <p>Вместо стены текста на слайде студенты видят четкую логику, акценты и визуальные якоря. Материал легче понимать и конспектировать.</p>
+        </div>
+        <div class="divider-row">
+          <h3>Единый стиль курса</h3>
+          <p>Соберу мастер-шаблон для всех ваших дисциплин: лекции, научные доклады и выступления на конференциях будут выглядеть цельно.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+   <!-- Избранные примеры работ (3 кейса с картинками) -->
+  <section id="preview" class="section">
+    <div class="container">
+      <div class="section-label">02 / ИЗБРАННЫЕ КЕЙСЫ</div>
+      <div class="preview-top">
+        <h2 class="section-title">Примеры работ</h2>
+        <a href="portfolio.html" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+          Полное портфолио ↗
+        </a>
+      </div>
+
+      <div class="cases-grid-3">
+        <article class="case-card">
+          <div class="case-img">
+            <img src="slide1.png" alt="Схема процесса" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag">ТЕХНИЧЕСКИЕ НАУКИ</span>
+            <h4>Визуализация сложных процессов</h4>
+            <p>Переработка 40-страничного PDF-конспекта в наглядную пошаговую инфографику.</p>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-img">
+            <img src="slide2.png" alt="Исторический таймлайн" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag tag-blue">ГУМАНИТАРНЫЙ КУРС</span>
+            <h4>Лекция по истории и дизайну</h4>
+            <p>Журнальная верстка с крупной типографикой, акцентами на датах и сравнением эпох.</p>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-img">
+            <img src="slide3.png" alt="Научный доклад" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="case-meta">
+            <span class="tag">КОНФЕРЕНЦИЯ</span>
+            <h4>Презентация исследования</h4>
+            <p>Очистка громоздких таблиц с данными и перевод статистики в читаемые диаграммы.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Форматы работы -->
+  <section id="formats" class="section">
+    <div class="container">
+      <div class="section-label">03 / УСЛУГИ И ФОРМАТЫ</div>
+      <h2 class="section-title">Как мы можем работать</h2>
+
+      <div class="formats-grid">
+        <div class="format-card">
+          <h3>РЕДИЗАЙН ЛЕКЦИИ</h3>
+          <p>Обновлю вашу текущую презентацию: уберу лишний текст, перерисую графики и таблицы, расставлю визуальные акценты.</p>
+          <div class="format-footer">
+            <span class="pill-blue">Срок: 1–2 дня</span>
+            <a href="#contact" class="link-arrow">Заказать →</a>
+          </div>
+        </div>
+
+        <div class="format-card format-card-dark">
+          <h3>С НУЛЯ ПО ТЕЗИСАМ</h3>
+          <p>Вы скидываете план или документ в Word — я продумываю логику слайдов, подбираю визуал и собираю готовую презу.</p>
+          <div class="format-footer">
+            <span class="pill-orange">Срок: 2–3 дня</span>
+            <a href="#contact" class="link-arrow">Заказать →</a>
+          </div>
+        </div>
+
+        <div class="format-card">
+          <h3>ШАБЛОН ПОД КУРС</h3>
+          <p>Создам фирменный конструктор слайдов в PowerPoint, в который вы сами сможете легко вставлять новый текст и фото.</p>
+          <div class="format-footer">
+            <span class="pill-blue">Срок: 3–4 дня</span>
+            <a href="#contact" class="link-arrow">Заказать →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="section-label">04 / КОНТАКТЫ</div>
+      <h2 class="footer-title">ОБСУДИМ <br><span class="text-orange">ВАШ КУРС?</span></h2>
+      <p class="footer-desc">
+        Напишите мне и прикрепите любой старый файл — я бесплатно сделаю редизайн 2–3 слайдов для примера.
+      </p>
+
+     <div class="contact-bar">
+        <a href="https://vk.ru/id751983652" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Написать во ВКонтакте ↗
+        </a>
+        <button type="button" class="btn btn-outline" id="copyBtn" data-copy="https://vk.ru/id751983652">
+          Скопировать ссылку ВК
+        </button>
+        <a href="portfolio.html" target="_blank" rel="noopener noreferrer" class="btn btn-blue">
+          Все работы (Портфолио) ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Интерактивный ползунок До / После
+    const baRange = document.getElementById('baRange');
+    const baBefore = document.getElementById('baBefore');
+    const baHandle = document.getElementById('baHandle');
+
+    function updateSlider(val) {
+      baBefore.style.clipPath = `inset(0 ${100 - val}% 0 0)`;
+      baHandle.style.left = `${val}%`;
+    }
+
+    baRange.addEventListener('input', (e) => {
+      updateSlider(e.target.value);
+    });
+
+    // 2. Кнопка копирования ника в Telegram
+    const copyBtn = document.getElementById('copyBtn');
+    copyBtn.addEventListener('click', () => {
+      const nick = copyBtn.getAttribute('data-copy');
+      navigator.clipboard.writeText(nick);
+      const originalText = copyBtn.textContent;
+      copyBtn.textContent = 'Скопировано в буфер ✓';
+      setTimeout(() => { copyBtn.textContent = originalText; }, 2000);
+    });
+  </script>
+</body>
+</html>
