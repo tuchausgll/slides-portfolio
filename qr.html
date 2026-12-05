@@ -25,9 +25,9 @@
         Наведите камеру смартфона на QR-код, чтобы открыть примеры работ и контакты.
       </p>
 
-      <!-- Карточка с крупным QR-кодом -->
+      <!-- Карточка с готовой картинкой QR-кода -->
       <div style="background: #fff; border: 1.5px solid var(--text); padding: 28px; display: inline-block; margin-bottom: 28px;">
-        <img id="qrImage" src="" alt="QR-код портфолио" style="width: 260px; height: 260px; display: block;">
+        <img src="qr.png" alt="QR-код портфолио" style="width: 260px; height: 260px; display: block;">
       </div>
 
       <div>
@@ -39,15 +39,9 @@
   </main>
 
   <script>
-    // Автоматически берет ссылку на главную страницу вашего сайта
     const siteUrl = window.location.href.replace('qr.html', 'index.html');
-    
-    // Генерирует крупный QR-код в фирменном синем цвете МВЕУ (#1D5BFF)
-    const qrImg = document.getElementById('qrImage');
-    qrImg.src = `https://qrserver.com{encodeURIComponent(siteUrl)}`;
-
-    // Кнопка копирования ссылки
     const copyBtn = document.getElementById('copySiteBtn');
+    
     copyBtn.addEventListener('click', () => {
       navigator.clipboard.writeText(siteUrl);
       const oldText = copyBtn.textContent;
